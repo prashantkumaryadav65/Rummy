@@ -1,0 +1,1 @@
+# OpenCV detection logic placeholder
